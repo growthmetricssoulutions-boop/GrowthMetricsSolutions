@@ -193,6 +193,33 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 .bcard .go{margin-top:auto;color:#A78BFA;font-weight:700;font-size:14.5px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1}}
 </style>
+<style id="gm-pricing-css">
+.gm-pr{background:#0A0A0A;color:#fff;padding:96px 24px;position:relative;overflow:hidden}
+.gm-pr .pw{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.gm-pr .eb{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#A78BFA}
+.gm-pr h2{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(36px,4.6vw,56px);line-height:1.05;letter-spacing:-.02em;text-transform:uppercase}
+.gm-pr .o{color:#F97316}.gm-pr .v{color:#A78BFA}
+.gm-pr .build{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;padding:30px 34px;border-radius:26px;background:linear-gradient(120deg,rgba(249,115,22,.16),rgba(124,58,237,.26));border:1px solid rgba(167,139,250,.45)}
+.gm-pr .build small{font-size:12.5px;font-weight:800;letter-spacing:.14em;color:#FDBA74}
+.gm-pr .build b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(44px,6vw,72px);line-height:1}
+.gm-pr .build p{margin:6px 0 0;color:#D4D4D8;font-size:15.5px;line-height:1.6;max-width:560px}
+.gm-pr .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;align-items:stretch}
+.gm-pr .plan{position:relative;background:#141414;border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:30px 28px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,border-color .25s}
+.gm-pr .plan:hover{transform:translateY(-5px);border-color:rgba(167,139,250,.5)}
+.gm-pr .plan.rec{background:linear-gradient(170deg,#1E1033,#141414 70%);border:2px solid #8B5CF6;box-shadow:0 20px 60px rgba(124,58,237,.3)}
+.gm-pr .badge{position:absolute;top:-14px;left:28px;background:linear-gradient(90deg,#F97316,#8B5CF6);color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em;padding:7px 14px;border-radius:999px}
+.gm-pr .plan h3{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-size:22px;font-weight:800}
+.gm-pr .amt{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:44px;line-height:1}
+.gm-pr .amt span{font-family:Manrope,sans-serif;font-size:15px;font-weight:600;color:#A1A1AA}
+.gm-pr .plan p{margin:0;color:#A1A1AA;font-size:15px;line-height:1.6}
+.gm-pr ul{list-style:none;margin:6px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:12px}
+.gm-pr li{display:flex;gap:10px;font-size:14.5px;line-height:1.55;color:#E4E4E7}
+.gm-pr li:before{content:"✓";flex:0 0 20px;height:20px;border-radius:6px;background:rgba(124,58,237,.25);color:#C4B5FD;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.gm-pr .btn2{margin-top:auto;text-align:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#fff}
+.gm-pr .rec .btn2,.gm-pr .bbtn{background:#7C3AED;border-color:#7C3AED}
+.gm-pr .bbtn{color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px}
+.gm-pr .note{margin:0;font-size:13.5px;color:#71717A}
+</style>
 </head>
 <body>
 <canvas id="gm-grid" aria-hidden="true"></canvas>
@@ -276,6 +303,7 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <div class="sgrid"><div class="sitem rv"><span class="ic">01</span><h3>Research</h3><p>Your buyer, offer and competitors — before a single rupee is spent.</p></div><div class="sitem rv"><span class="ic">02</span><h3>Ad creatives</h3><p>Scroll-stopping images, videos and copy made for your product.</p></div><div class="sitem rv"><span class="ic">03</span><h3>Tracking setup</h3><p>Meta Pixel and Conversions API set up so purchases are counted correctly.</p></div><div class="sitem rv"><span class="ic">04</span><h3>Campaign structure</h3><p>Audiences, budgets and testing planned for sales or leads.</p></div><div class="sitem rv"><span class="ic">05</span><h3>Weekly optimisation</h3><p>Cut what fails, scale what sells — every week.</p></div><div class="sitem rv"><span class="ic">06</span><h3>Clear reports</h3><p>Spend, orders, cost per purchase and return — in simple numbers.</p></div></div>
 </div></section>
 
+<!--gm-pricing--><section id="meta-pricing" class="gm-pr"><div class="pw"><div style="display:flex;flex-direction:column;gap:14px;max-width:780px"><span class="eb">Meta ads pricing</span><h2>Simple, <span class="o">honest</span> <span class="v">pricing</span></h2></div><div style="display:flex;flex-direction:column;gap:8px"><span class="eb" style="color:#FDBA74">Monthly management fee</span><p style="margin:0;color:#A1A1AA;font-size:15.5px;line-height:1.6;max-width:720px">Ad spend is paid by you directly to Meta from your own ad account — you always control the budget.</p></div><div class="plans"><div class="plan rv"><h3>Starter</h3><div class="amt">₹7,999<span> / month</span></div><p>For your first steady sales from ads.</p><ul><li>1 ad account: Facebook + Instagram</li><li>Pixel & Conversions API set up and checked</li><li>Up to 2 campaigns, 4 new ad creatives a month</li><li>Audience research and weekly optimisation</li><li>Monthly report: spend, orders, cost per sale</li></ul><a class="btn2" href="https://wa.me/918318490298?text=Hi%2C%20I%20want%20the%20Starter%20Meta%20Ads%20plan%20%28%E2%82%B97%2C999/month%29">Choose Starter →</a></div><div class="plan rv rec"><span class="badge">RECOMMENDED</span><h3>Growth</h3><div class="amt">₹14,999<span> / month</span></div><p>Scale what works and cut what wastes money.</p><ul><li>Everything in Starter</li><li>Up to 5 campaigns, 8 new ad creatives a month</li><li>Retargeting: website visitors & cart abandoners</li><li>A/B testing of offers, audiences and creatives</li><li>Weekly report + monthly strategy call</li></ul><a class="btn2" href="https://wa.me/918318490298?text=Hi%2C%20I%20want%20the%20Growth%20Meta%20Ads%20plan%20%28%E2%82%B914%2C999/month%29">Choose Growth →</a></div><div class="plan rv"><h3>Scale</h3><div class="amt">₹24,999<span> / month</span></div><p>For brands spending big and growing fast.</p><ul><li>Everything in Growth</li><li>Unlimited campaigns, 15+ new creatives a month</li><li>Reels & video ad scripts</li><li>Landing page and offer suggestions</li><li>Priority WhatsApp support, same-day changes</li></ul><a class="btn2" href="https://wa.me/918318490298?text=Hi%2C%20I%20want%20the%20Scale%20Meta%20Ads%20plan%20%28%E2%82%B924%2C999/month%29">Choose Scale →</a></div></div><p class="note">Management fee only — ad spend is paid directly to Meta. Prices exclude GST if applicable. Month-to-month, cancel anytime.</p></div></section><!--/gm-pricing-->
 <section><div class="wrap" style="display:flex;flex-direction:column;gap:40px">
 <div style="display:flex;flex-direction:column;gap:14px"><span class="eyebrow">How we work</span><h2 class="h2">Simple, <span class="v">clear steps</span></h2></div>
 <div class="steps"><div class="step rv"><h3>Audit</h3><p>We check your offer, website and any past ads.</p></div><div class="step rv"><h3>Set up tracking</h3><p>Pixel and events tested before launch.</p></div><div class="step rv"><h3>Launch &amp; test</h3><p>Several creatives and audiences go live with a test budget.</p></div><div class="step rv"><h3>Scale</h3><p>Winning ads get more budget; the rest are switched off.</p></div></div>
