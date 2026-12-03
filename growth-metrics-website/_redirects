@@ -1,0 +1,9 @@
+# Old Shopify store URLs -> new site
+/products/*                    /                 301
+/collections/*                 /                 301
+/pages/data-sharing-opt-out    /privacy-policy/  301
+/pages/privacy-policy          /privacy-policy/  301
+/pages/terms-of-service        /terms/           301
+/pages/contact                 /#contact         301
+/policies/*                    /privacy-policy/  301
+/cart                          /                 301
