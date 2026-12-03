@@ -5,5 +5,12 @@
 /pages/privacy-policy          /privacy-policy/  301
 /pages/terms-of-service        /terms/           301
 /pages/contact                 /#contact         301
+/policies/privacy-policy       /privacy-policy/  301
+/policies/terms-of-service     /terms/           301
 /policies/*                    /privacy-policy/  301
+/pages/digital-delivery-policy /terms/           301
+/pages/refund-policy           /terms/           301
+/pages/*                       /                 301
+/search                        /                 301
+/blogs/*                       /blog/            301
 /cart                          /                 301
