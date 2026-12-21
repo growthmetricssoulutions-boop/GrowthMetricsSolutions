@@ -254,6 +254,20 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <label><input type="checkbox"> Meta purchases roughly match your real orders</label>
 </div>
 
+<h2>How to set up the Meta Conversions API: 3 ways</h2>
+<ol>
+<li><strong>Partner integration (easiest):</strong> if your store is on Shopify, WooCommerce or another supported platform, connect it from Events Manager or the platform's Facebook &amp; Instagram app. It sends server events for you.</li>
+<li><strong>Conversions API Gateway:</strong> a Meta-made setup that runs on your own cloud account and sends events without writing code for each event.</li>
+<li><strong>Direct integration:</strong> a developer sends events from your server (or server-side Google Tag Manager). Most control, most work.</li>
+</ol>
+<h2>Conversions API for ecommerce: which events to send</h2>
+<ul>
+<li><strong>ViewContent</strong> — product page views</li>
+<li><strong>AddToCart</strong> — add to cart</li>
+<li><strong>InitiateCheckout</strong> — checkout started</li>
+<li><strong>Purchase</strong> — with <em>value</em> and <em>currency</em> (INR), so Meta can optimise for revenue</li>
+</ul>
+<div class="callout"><b>Remember:</b> send the same event ID from the Pixel and the server for each event, or Meta will count purchases twice.</div>
 <h2>The bottom line</h2>
 <p>Good creatives can't beat bad data. Fix tracking first — then every rupee of ad spend teaches Meta something useful.</p>
 
