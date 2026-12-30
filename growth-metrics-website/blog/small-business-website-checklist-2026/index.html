@@ -193,7 +193,7 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 .bcard .go{margin-top:auto;color:#A78BFA;font-weight:700;font-size:14.5px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "7 Things Every Small Business Website Needs in 2026", "description": "The checklist we run before any website goes live — speed, WhatsApp, trust, SEO, tracking and more — so your site brings enquiries, not just visitors.", "datePublished": "2026-11-12", "image": "https://growthmetricssolutions.com/blog/img/website-checklist.jpg", "author": {"@type": "Person", "name": "Mohd Anas Khan"}, "publisher": {"@type": "Organization", "name": "Growth Metrics Solutions", "url": "https://growthmetricssolutions.com/", "logo": {"@type": "ImageObject", "url": "https://growthmetricssolutions.com/favicon-512.png"}}, "mainEntityOfPage": "https://growthmetricssolutions.com/blog/small-business-website-checklist-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "7 Things Every Small Business Website Needs in 2026", "description": "The checklist we run before any website goes live — speed, WhatsApp, trust, SEO, tracking and more — so your site brings enquiries, not just visitors.", "datePublished": "2026-11-12", "dateModified": "2026-12-30", "image": "https://growthmetricssolutions.com/blog/img/website-checklist.jpg", "author": {"@type": "Person", "name": "Mohd Anas Khan"}, "publisher": {"@type": "Organization", "name": "Growth Metrics Solutions", "url": "https://growthmetricssolutions.com/", "logo": {"@type": "ImageObject", "url": "https://growthmetricssolutions.com/favicon-512.png"}}, "mainEntityOfPage": "https://growthmetricssolutions.com/blog/small-business-website-checklist-2026/"}</script>
 </head>
 <body>
 <canvas id="gm-grid" aria-hidden="true"></canvas>
@@ -218,7 +218,7 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <a class="crumb in d1" href="/blog">← All insights</a>
 <div class="tags in d1" style="margin-top:22px"><span>Websites</span></div>
 <h1 class="in d2">7 Things Every Small Business Website Needs in 2026</h1>
-<div class="meta in d3"><span class="au"><img src="/connect/anas.jpg" alt="Mohd Anas Khan"><span><b>Mohd Anas Khan</b> · Founder &amp; CEO</span></span><span>12 November 2026</span><span>6 min read</span></div>
+<div class="meta in d3"><span class="au"><img src="/connect/anas.jpg" alt="Mohd Anas Khan"><span><b>Mohd Anas Khan</b> · Founder &amp; CEO</span></span><span>Updated 30 December 2026</span><span>7 min read</span></div>
 <img loading="lazy" decoding="async" class="cover in d4" src="/blog/img/website-checklist.jpg" alt="7 Things Every Small Business Website Needs in 2026">
 </div></section>
 <section style="padding-top:24px"><div class="art prose2">
@@ -245,6 +245,37 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <h2>5. Basic SEO and a Google Business Profile</h2>
 <p>Every page needs a proper title and description, one H1, fast-loading images with alt text, and a sitemap submitted in <strong>Google Search Console</strong>. If you serve a city, a complete <strong>Google Business Profile</strong> is the cheapest local marketing you'll ever do — it puts you on Google Maps.</p>
 
+<h3>Tell Google your business details in code (schema)</h3>
+<p>Schema is a short block of code in your page that tells Google your business name, address, phone, hours and website in a fixed format, so it does not have to guess. Google calls it <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener">LocalBusiness structured data</a>. It needs only two things, your name and address, and Google also recommends your phone, website link, opening hours, price range and map location.</p>
+<p>Use the most specific business type you can, such as Dentist, Restaurant or Store, rather than the general LocalBusiness. Put it on your homepage and contact page, and keep every detail the same as your Google Business Profile.</p>
+<p>A starting template (replace everything in brackets):</p>
+<pre style="margin:0 0 22px;padding:18px 20px;background:#141414;border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow-x:auto;font-size:13.5px;line-height:1.6;color:#E4E4E7;white-space:pre"><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "[Dentist / Restaurant / Store / LocalBusiness]",
+  "name": "[Business name]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street and area]",
+    "addressLocality": "Kanpur",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "[PIN]",
+    "addressCountry": "IN"
+  },
+  "telephone": "[+91 phone]",
+  "url": "[https://yourwebsite.com/]",
+  "priceRange": "[₹₹]",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "[10:00]",
+    "closes": "[19:00]"
+  }],
+  "sameAs": ["[Google Business Profile link]", "[Instagram link]"]
+}
+&lt;/script&gt;</code></pre>
+<p>After adding it, paste your page link into Google’s <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> to check the code reads correctly. Want ChatGPT and Google’s AI answers to find you too? See our <a href="/blog/ai-search-small-business-website-india/">AI search readiness guide</a>.</p>
+
 <h2>6. Tracking from day one</h2>
 <p>If you can't measure it, you can't grow it. Before launch, set up <strong>Google Analytics 4</strong>, <strong>Search Console</strong> and the <strong>Meta Pixel</strong> (with Conversions API if you sell online). Track the actions that matter: WhatsApp clicks, calls, form submits and purchases.</p>
 
@@ -258,6 +289,7 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <label><input type="checkbox"> WhatsApp &amp; call buttons with pre-filled message</label>
 <label><input type="checkbox"> Reviews, real photos and full contact details</label>
 <label><input type="checkbox"> Titles, descriptions, sitemap &amp; Google Business Profile</label>
+<label><input type="checkbox"> Business schema added and tested</label>
 <label><input type="checkbox"> GA4, Search Console &amp; Meta Pixel set up</label>
 <label><input type="checkbox"> Pricing hint, FAQ, SSL and policy pages</label>
 </div>
@@ -265,7 +297,7 @@ td:first-child{color:#A1A1AA;font-weight:600}tr:last-child td{border-bottom:0}
 <h2>The bottom line</h2>
 <p>A good website isn't about fancy animations — it's about turning visitors into conversations. Tick all seven and your site will work as hard as you do. Want us to check your site against this list? Send us the link on WhatsApp — it's free.</p>
 
-<div data-ctx-links style="margin:36px 0 8px;display:grid;gap:14px"><div style="border:1px solid rgba(139,92,246,.35);background:rgba(124,58,237,.08);border-radius:16px;padding:18px 20px"><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#A78BFA;text-transform:uppercase;margin-bottom:6px">Our service</div><a href="/services/website-development/" style="font-weight:800;font-size:18px;color:#fff;text-decoration:none">Website development from ₹5,999 →</a><p style="margin:6px 0 0;color:#A1A1AA;font-size:15px">Mobile-first business websites with WhatsApp, enquiry form and Google SEO built in. <a href="/pricing/" style="color:#C4B5FD">See pricing</a>.</p></div><div style="border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px 20px"><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#FDBA74;text-transform:uppercase;margin-bottom:6px">Read next</div><ul style="margin:0;padding-left:18px;display:grid;gap:6px"><li><a href="/blog/do-i-need-a-website-if-i-have-instagram/">Do You Need a Website If You Already Have Instagram?</a></li><li><a href="/blog/website-development-cost-india/">Website Development Cost in India (2026): What a Small Business Should Pay</a></li><li><a href="/blog/shopify-vs-wordpress-vs-custom-website-india/">Shopify vs WordPress vs Custom Website: What Should an Indian Small Business Choose?</a></li><li><a href="/blog/whatsapp-business-for-sellers/">WhatsApp Business for Sellers: 6 Free Features That Close More Orders</a></li></ul></div></div><div class="endcta"><div><h3>Want this done for your business?</h3><p>Free growth audit — we reply on WhatsApp within one working day.</p></div><a class="btn btn-v" style="padding:15px 24px;font-size:15px" href="https://wa.me/918318490298?text=Hi%2C%20I%20read%20your%20guide%20and%20want%20a%20free%20growth%20audit">Get free audit →</a></div>
+<div data-ctx-links style="margin:36px 0 8px;display:grid;gap:14px"><div style="border:1px solid rgba(139,92,246,.35);background:rgba(124,58,237,.08);border-radius:16px;padding:18px 20px"><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#A78BFA;text-transform:uppercase;margin-bottom:6px">Our service</div><a href="/services/website-development/" style="font-weight:800;font-size:18px;color:#fff;text-decoration:none">Website development from ₹5,999 →</a><p style="margin:6px 0 0;color:#A1A1AA;font-size:15px">Mobile-first business websites with WhatsApp, enquiry form and Google SEO built in. <a href="/pricing/" style="color:#C4B5FD">See pricing</a>.</p></div><div style="border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px 20px"><div style="font-size:12px;letter-spacing:.12em;font-weight:700;color:#FDBA74;text-transform:uppercase;margin-bottom:6px">Read next</div><ul style="margin:0;padding-left:18px;display:grid;gap:6px"><li><a href="/blog/ai-search-small-business-website-india/">Is Your Business Website Ready for AI Search?</a></li><li><a href="/blog/do-i-need-a-website-if-i-have-instagram/">Do You Need a Website If You Already Have Instagram?</a></li><li><a href="/blog/website-development-cost-india/">Website Development Cost in India (2026): What a Small Business Should Pay</a></li><li><a href="/blog/shopify-vs-wordpress-vs-custom-website-india/">Shopify vs WordPress vs Custom Website: What Should an Indian Small Business Choose?</a></li><li><a href="/blog/whatsapp-business-for-sellers/">WhatsApp Business for Sellers: 6 Free Features That Close More Orders</a></li></ul></div></div><div class="endcta"><div><h3>Want this done for your business?</h3><p>Free growth audit — we reply on WhatsApp within one working day.</p></div><a class="btn btn-v" style="padding:15px 24px;font-size:15px" href="https://wa.me/918318490298?text=Hi%2C%20I%20read%20your%20guide%20and%20want%20a%20free%20growth%20audit">Get free audit →</a></div>
 
 <div class="src"><h3>Sources</h3><ol><li><a href="https://thinkwithgoogle.com/data/page-load-time-statistics" target="_blank" rel="noopener">Think with Google — page load time statistics</a></li><li><a href="https://search.google.com/search-console/about" target="_blank" rel="noopener">Google Search Console</a></li><li><a href="https://www.google.com/business/" target="_blank" rel="noopener">Google Business Profile</a></li></ol></div>
 </div></section>
